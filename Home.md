@@ -3,7 +3,7 @@
 You can easily expose your S3 gem server via a CloudFront distribution. You
 can secure your bucket via http basic auth, which Bundler supports, using Lambda@Edge.
 
-1. Create a Lambda Function such as below in the US-East-1 (N. Virginia) to handle authentication
+1. Create a Lambda Function such as below in the US-East-1 (N. Virginia) region to handle authentication
 (Lambda@Edge requires the Lambda Function to be in US-East-1 for Lambda@Edge).
 * This example will check for HTTP basic auth using the username / password constants hard coded in the function. You could extend this to perform authentication with some other internal system, if desired.
 
