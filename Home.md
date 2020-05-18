@@ -5,9 +5,7 @@ can secure your bucket via http basic auth, which Bundler supports, using Lambda
 
 1. Create a Lambda Function such as below in the US-East-1 (N. Virginia) to handle authentication
 (Lambda@Edge requires the Lambda Function to be in US-East-1 for Lambda@Edge).
-* This example will check for HTTP basic auth using the username / password constants hard coded in the function. You
-could extend this to perform authentication with some other internal system, if desired.
-* an IAMRole will be created for the function.
+* This example will check for HTTP basic auth using the username / password constants hard coded in the function. You could extend this to perform authentication with some other internal system, if desired.
 
 ```javascript 1.8
 'use strict';
