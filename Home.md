@@ -68,7 +68,8 @@ editing the function.
 5. Create your CloudFront distribution
     1. The distribution origin should be your S3 bucket
     2. You can set Viewer Protocol to https only.
-    3. Under Lambda Function Associations, choose `Viewer Request` and paste in the Lambda Function ARN
+    3. Set minimum and maximum TTL to 0 to ensure your files are always retrieved from the S3 bucket
+    4. Under Lambda Function Associations, choose `Viewer Request` and paste in the Lambda Function ARN
     (with the version number at the end i.e. `the:full:arn:1`)
 
 6. Copy your distribution domain and create a URL for your Gemfile as follows:
